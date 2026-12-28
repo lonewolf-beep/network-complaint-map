@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; }
+body { font: 16px/1.5 system-ui, sans-serif; margin: 0; }
+main { max-width: 40rem; margin: auto; padding: 1rem; }
+select { font: inherit; margin-left: .5rem; }
+svg { width: 100%; }
+circle { opacity: .55; }
+.urgent { fill: #c62848; }
+.normal { fill: #00838f; }
+text { font-size: 3.5px; text-anchor: middle; fill: currentColor; }
