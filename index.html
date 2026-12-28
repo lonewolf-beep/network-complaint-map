@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Network Complaint Map</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Where should engineers go first?</h1>
+    <p>Independent student prototype using synthetic complaints. Positions are schematic. Red marks the top three areas.</p>
+    <label for="type">Complaint type</label>
+    <select id="type"></select>
+    <svg id="map" viewBox="0 0 100 100" role="img" aria-label="Complaint severity by area; the list below gives the same data"></svg>
+    <ol id="ranking" aria-live="polite"></ol>
+  </main>
+  <script src="src/logic.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
